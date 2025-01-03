@@ -1,0 +1,1 @@
+Projek ini dikerjakan untuk memenuhi tugas UAS mata kuliah Pengembangan Aplikasi Mobile. Kami membuat aplikasi berita untuk memudahkan pembaca mengakses berita yang kredibel dan sesuai dengan referensi pengguna. Cek demonya pada link https://youtu.be/Eh-nqTPsrfk
